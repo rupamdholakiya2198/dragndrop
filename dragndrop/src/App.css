@@ -1,0 +1,68 @@
+body {
+  font-family: sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+.card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 420px;
+}
+
+h2 {
+  margin: 0 0 6px;
+}
+
+.subtitle {
+  margin-top: -4px;
+  font-size: 14px;
+  color: #777;
+}
+
+.grid {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.box {
+  background: #f7f7f7;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 16px 0;
+  font-size: 20px;
+  cursor: grab;
+  user-select: none;
+  transition: 0.15s;
+}
+
+/* DRAGGING */
+.box.dragging {
+  opacity: 0.3;
+  border-color: #4caf50;
+}
+
+/* TARGET area highlight */
+.box.over {
+  border-color: #2f80ed;
+  background: #eef5ff;
+}
+
+/* Tooltip text */
+.tip {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #777;
+}
